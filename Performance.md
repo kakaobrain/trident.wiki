@@ -1,6 +1,7 @@
 ## Table of Contents
 
 - [Notice](#notice)
+- [AdaptiveAvgPool2d](#adaptiveavgpool2d)
 - [InstanceNorm](#instancenorm)
 - [LeakyReLU](#leakyrelu)
 - [Linear](#linear)
@@ -11,6 +12,23 @@
 ## Notice
 
 All benchmarks run on [NVIDIA V100](https://www.nvidia.com/en-us/data-center/v100).
+
+## AdaptiveAvgPool2d
+
+![plot](https://github.com/kakaobrain/trident/assets/7459074/9d6a8bb3-c9b7-4b71-bdb8-0f0f7d9a24aa)
+
+```text
+adaptive avg pool2d forward:
+   output_size     torch   trident
+0          2.0  2.674750  0.056673
+1          4.0  0.681592  0.027180
+2          8.0  0.254319  0.020148
+3         16.0  0.108910  0.017214
+4         32.0  0.032676  0.011313
+5         64.0  0.018398  0.008895
+6        128.0  0.017477  0.008222
+7        256.0  0.029015  0.008140
+```
 
 ## InstanceNorm
 
