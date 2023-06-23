@@ -1,15 +1,4 @@
-## Table of Contents
-
-- [Notice](#notice)
-- [AdaptiveAvgPool2d](#adaptiveavgpool2d)
-- [InstanceNorm](#instancenorm)
-- [LeakyReLU](#leakyrelu)
-- [Linear](#linear)
-- [MaxPool2d](#maxpool2d)
-- [ReLU](#relu)
-- [Softmax](#softmax)
-
-## Notice
+## Information
 
 All benchmarks run on [NVIDIA V100](https://www.nvidia.com/en-us/data-center/v100).
 
@@ -28,6 +17,26 @@ adaptive avg pool2d forward:
 5         64.0  0.018398  0.008895
 6        128.0  0.017477  0.008222
 7        256.0  0.029015  0.008140
+```
+
+## Conv2d
+
+![plot](https://github.com/kakaobrain/trident/assets/7459074/4beff201-1ae1-4d04-b282-e37a9ded698b)
+
+```text
+conv2d forward:
+    wgt_sz     torch   trident
+0      2.0  0.099422  0.122513
+1      3.0  0.061509  0.290947
+2      4.0  0.050725  0.289070
+3      5.0  0.067884  0.805697
+4      6.0  0.085245  0.802658
+5      7.0  0.107565  0.798086
+6      8.0  0.131357  0.794813
+7      9.0  0.160029  5.350399
+8     10.0  0.182214  5.316487
+9     11.0  0.217519  5.282696
+10    12.0  0.280512  5.251812
 ```
 
 ## InstanceNorm
