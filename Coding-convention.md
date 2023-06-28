@@ -2,11 +2,13 @@
 
 | Expansion    | Abbreviation |
 |--------------|--------------|
+| `activation` | `act`        |
 | `block`      | `blk`        |
 | `block_size` | `bz`         |
 | `batch`      | `bt`         |
 | `bias`       | `bis`        |
 | `channel`    | `ch`         |
+| `criterion`  | `crt`        |
 | `element`    | `elem`       |
 | `group`      | `grp`        |
 | `height`     | `h`          |
@@ -19,5 +21,6 @@
 | `pointer`    | `ptr`        |
 | `stride`     | `st`         |
 | `size`       | `sz`         |
+| `target`     | `tgt`        |
 | `width`      | `w`          |
 | `weight`     | `wgt`        |
