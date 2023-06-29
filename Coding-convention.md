@@ -4,12 +4,13 @@
 |--------------|--------------|
 | `activation` | `act`        |
 | `block`      | `blk`        |
-| `block_size` | `bz`         |
+| `block_size` | `bs`         |
 | `batch`      | `bt`         |
 | `bias`       | `bis`        |
 | `channel`    | `ch`         |
 | `criterion`  | `crt`        |
 | `element`    | `elem`       |
+| `gradient`   | `grad`       |
 | `group`      | `grp`        |
 | `height`     | `h`          |
 | `input`      | `in`         |
@@ -22,5 +23,6 @@
 | `stride`     | `st`         |
 | `size`       | `sz`         |
 | `target`     | `tgt`        |
+| `vector`     | `vec`        |
 | `width`      | `w`          |
 | `weight`     | `wgt`        |
