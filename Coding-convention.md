@@ -20,6 +20,7 @@
 | `number`     | `num`        |
 | `output`     | `out`        |
 | `pointer`    | `ptr`        |
+| `shape`      | `sp`         |
 | `stride`     | `st`         |
 | `size`       | `sz`         |
 | `target`     | `tgt`        |
