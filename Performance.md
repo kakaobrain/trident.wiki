@@ -78,6 +78,25 @@ instance norm forward:
 9       16384.0  0.621822  0.337800
 ```
 
+## LayerNorm
+
+![plot](https://github.com/kakaobrain/trident/assets/7459074/d32afae3-1e2b-49e8-be02-a735c58eca10)
+
+```text
+layer norm:
+    vec_sz     torch   trident
+0     64.0  0.007155  0.005181
+1    128.0  0.006422  0.005007
+2    256.0  0.006232  0.005004
+3    512.0  0.006340  0.005074
+4   1024.0  0.007062  0.005154
+5   2048.0  0.008695  0.005500
+6   4096.0  0.011381  0.005932
+7   8192.0  0.016206  0.007202
+8  16384.0  0.027273  0.009753
+9  32768.0  0.054955  0.021282
+```
+
 ## LeakyReLU
 
 ![plot](https://github.com/kakaobrain/trident/assets/7459074/13996ed4-253e-41c4-95c9-3bbfb969e203)
