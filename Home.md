@@ -2,5 +2,4 @@
 
 ## Table of Contents
 
-- [Coding convention](https://github.com/kakaobrain/trident/wiki/Coding-convention)
 - [Performance](https://github.com/kakaobrain/trident/wiki/Performance)
